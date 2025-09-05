@@ -1,0 +1,40 @@
+.custom-input {
+  position: relative;
+  $root: &;
+
+  &--error {
+    .custom-input__error {
+      display: block;
+    }
+
+    .custom-input__field {
+      outline: 1px solid red;
+    }
+  }
+
+  &__field {
+    border: 1px solid transparent;
+    background-color: rgba($color-jaguar, .05);
+    border-radius: 200px;
+    font-size: 17px;
+    line-height: 1.5;
+    padding: 15px 20px;
+    width: 100%;
+    outline: none;
+
+    &::placeholder {
+      color: $color-jaguar;
+    }
+
+    &:hover,
+    &:focus-visible {
+      background-color: rgba($color-jaguar, .08);
+      outline: none;
+    }
+  }
+
+  &__error {
+    color: $color-orange-red;
+    display: none;
+  }
+}

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Проблема с входом - Газпромбанк Бизнес-Онлайн</title>
+</head>
+
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="header__wrapper">
+        <a class="header__logo" href="#" aria-label="Переход на главную страницу">
+          <svg class="header__icon" width="203" height="50" aria-hidden="true">
+            <use xlink:href="images/sprite.svg#icon-logo"></use>
+          </svg>
+        </a>
+        <div class="header__right">
+          <div class="header__text-wrapper">
+            <span class="header__text">Топ-3 лучших банков для корпоративных клиентов</span>
+            <span class="header__text header__text--grey">По версии Markswebb</span>
+          </div>
+          <a class="header__right-link" href="#">
+            <svg class="header__right-icon" width="56" height="56" aria-hidden="true">
+              <use xlink:href="images/sprite.svg#icon-markswebb"></use>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="main">
+    <section class="forgot-data">
+      <h1 class="visually-hidden">Забыл пароль</h1>
+      <div class="container">
+        <div class="forgot-data__wrapper">
+          <form class="forgot-data-form" action="#" method="post">
+            <fieldset class="forgot-data-form__group">
+              <legend class="forgot-data-form__heading">Не можете войти?</legend>
+              <div class="forgot-data-form__wrapper">
+                <div class="custom-radio">
+                  <input class="custom-radio__field visually-hidden" type="radio" name="forgot-password"
+                    id="new-password" required>
+                  <label class="custom-radio__label" for="new-password">Установить новый пароль</label>
+                </div>
+                <div class="custom-radio">
+                  <input class="custom-radio__field visually-hidden" type="radio" name="forgot-password"
+                    id="restore-login" required>
+                  <label class="custom-radio__label" for="restore-login">Восстановить логин</label>
+                </div>
+              </div>
+            </fieldset>
+            <button class="forgot-data-form__button btn" type="submit" disabled>Продолжить</button>
+            <button class="forgot-data-form__button-back" type="button" aria-label="Вернуться назад">
+              <svg class="forgot-data-form__button-back-icon" width="20" height="20" aria-hidden="true">
+                <use xlink:href="images/sprite.svg#arrow-left"></use>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__wrapper">
+        <div class="footer__left">
+          <a class="footer__contact" href="tel:+78001001189">
+            <svg class="footer__contact-icon" width="20" height="20" aria-hidden="true">
+              <use xlink:href="images/sprite.svg#icon-phone"></use>
+            </svg>
+            <span class="footer__contact-text">8 800 100 11 89</span>
+          </a>
+          <a class="footer__contact" href="#">
+            <svg class="footer__contact-icon" width="20" height="20" aria-hidden="true">
+              <use xlink:href="images/sprite.svg#icon-telegramm"></use>
+            </svg>
+            <span class="footer__contact-text">Написать в Telegram</span>
+          </a>
+          <span class="footer__copyright">© 2024 Банк ГПБ (АО) Генеральная лицензия Банка России №354</span>
+          <a class="footer__personal-data" href="#">Политика обработки персональных данных</a>
+        </div>
+        <button class="footer__button-theme">
+          <span class="footer__button-text">Светлая тема</span>
+          <svg class="footer__theme-icon" width="16" height="16" aria-hidden="true">
+            <use xlink:href="images/sprite.svg#icon-theme"></use>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

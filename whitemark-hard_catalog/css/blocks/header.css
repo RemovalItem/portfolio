@@ -1,0 +1,106 @@
+.header {
+    background-color: #EFEDE7;
+    position: fixed;
+    z-index: 10;
+    width: 100%;
+    height: 80px;
+}
+
+.header__wrapper {
+    display: grid;
+    grid-template-columns: 1fr 420px 1fr;
+    align-items: center;
+}
+
+.header__burger {
+    display: flex;
+    width: 44px;
+    height: 30px;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    background-color: transparent;
+}
+
+.header__buttons {
+    display: flex;
+    border: none;
+    height: 90px;
+    border-radius: 0 0 20px 20px;
+    padding: 0;
+    overflow: hidden;
+    box-shadow: 0px 2px 20px 0px #0000001A;
+    padding: 0;
+}
+
+.header__button {
+    width: 210px;
+    display: flex;
+    gap: 9px;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    margin: 0;
+    padding: 0;
+    background-color: #F3F3F3;
+    cursor: pointer;
+    font-size: 12px;
+    line-height: 14px;
+    letter-spacing: -0.04em;
+    color: #090909;
+}
+
+.header__button--light {
+    color: #AC8361;
+    background-color: #FFFFFF;
+}
+
+.header__right {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+}
+
+.header__language {
+    cursor: pointer;
+    margin: 0;
+    padding: 0;
+    font-size: 14px;
+    line-height: 18px;
+    color: #090909;
+    border: none;
+    background-color: transparent;
+    position: relative;
+}
+
+.header__like {
+    margin: 0;
+    background-color: transparent;
+    border: none;
+    position: relative;
+    color: #AC8361;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.header__like-icon {
+    position: absolute;
+    z-index: -1;
+}
+
+.header__like-count {
+    font-size: 10px;
+    line-height: 12px;
+    color: #FFFFFF;
+}
+
+.header__phone {
+    font-size: 14px;
+    line-height: 18px;
+    color: #090909;
+}

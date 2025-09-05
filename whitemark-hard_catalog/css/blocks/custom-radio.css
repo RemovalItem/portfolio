@@ -1,0 +1,53 @@
+.custom-radio {
+    width: 100%;
+    display: flex;
+}
+
+.custom-radio:first-child .custom-radio__label {
+    border-left: 1px solid #AD8361;
+}
+
+.custom-radio:hover .custom-radio__label {
+    color: #090909;
+}
+
+.custom-radio__field:focus-visible+.custom-radio__label {
+    background-color: #EFEDE7;
+    outline: none;
+}
+
+.custom-radio--size-xl {
+    grid-column: span 2;
+}
+
+.custom-radio--size-xl:nth-child(3) .custom-radio__label {
+    border-left: 1px solid #AD8361;
+    border-top: none;
+}
+
+.custom-radio__label {
+    width: 100%;
+    border-top: 1px solid #AD8361;
+    border-right: 1px solid #AD8361;
+    border-bottom: 1px solid #AD8361;
+    background-color: #F3F3F3;
+    cursor: pointer;
+    text-align: center;
+    padding: 5px;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 14px;
+    letter-spacing: -0.04em;
+    color: #AD8361;
+    user-select: none;
+}
+
+.custom-radio__field:checked+.custom-radio__label {
+    background-color: #AD8361;
+    color: #FFFFFF;
+}
+
+.custom-radio__field:disabled+.custom-radio__label {
+    color: rgba(173, 131, 97, 0.5);
+    border: 1px solid rgba(173, 131, 97, 0.5);
+}

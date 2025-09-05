@@ -1,0 +1,77 @@
+.filter-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.filter-form__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.filter-form__count {
+    font-size: 14px;
+    line-height: 18px;
+    letter-spacing: -0.04em;
+    font-weight: 300;
+}
+
+.filter-form__reset-button {
+    border: none;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    padding: 0;
+    font-weight: 300;
+}
+
+.filter-form__reset-button:hover,
+.filter-form__reset-button:hover .filter-form__reset-icon {
+    color: #AD8361;
+}
+
+.filter-form__group {
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+.filter-form__group-name {
+    font-weight: 300;
+    border: none;
+    padding: 0;
+    margin: 0 0 16px;
+    font-size: 12px;
+    line-height: 14px;
+    letter-spacing: -0.04em;
+}
+
+.filter-form__group-inner {
+    display: flex;
+}
+
+.filter-form__group--type {
+    position: relative;
+}
+
+.filter-form__group--type .filter-form__group-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.filter-form__group--checkbox .filter-form__group-inner {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px 0;
+}
+
+.filter-form__group-btn {
+    position: absolute;
+    right: -184px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+}

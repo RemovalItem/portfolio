@@ -1,0 +1,66 @@
+.footer {
+    padding: 0 0 28px;
+}
+
+.footer__wrapper {
+    display: grid;
+    grid-template-columns: 1fr 133px;
+    /* justify-content: space-between; */
+}
+
+.footer__left {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+.footer__contact {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+    color: #ADAFBA;
+}
+
+.footer__contact:hover,
+.footer__contact:focus-visible,
+.footer__contact:hover .footer__contact-icon,
+.footer__contact:focus-visible .footer__contact-icon {
+    color: #3356D7;
+    outline: none;
+}
+
+.footer__copyright,
+.footer__personal-data {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 14px;
+    color: #ADAFBA;
+}
+
+.footer__personal-data:hover,
+.footer__personal-data:focus-visible {
+    color: #3356D7;
+}
+
+.footer__button-theme {
+    display: flex;
+    align-items: baseline;
+    gap: 11px;
+    border: none;
+    font-size: 16px;
+    line-height: 20px;
+    color: #767A85;
+    font-weight: 400;
+    background-color: transparent;
+    padding: 0;
+    cursor: pointer;
+}
+
+.footer__button-theme:hover,
+.footer__button-theme:focus-visible {
+    color: #3356D7;
+    outline: none;
+}

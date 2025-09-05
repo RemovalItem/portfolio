@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Регистрация - Газпромбанк Бизнес-Онлайн</title>
+</head>
+
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="header__wrapper">
+        <a class="header__logo" href="#" aria-label="Переход на главную страницу">
+          <svg class="header__icon" width="203" height="50" aria-hidden="true">
+            <use xlink:href="images/sprite.svg#icon-logo"></use>
+          </svg>
+        </a>
+        <div class="header__right">
+          <div class="header__text-wrapper">
+            <span class="header__text">Топ-3 лучших банков для корпоративных клиентов</span>
+            <span class="header__text header__text--grey">По версии Markswebb</span>
+          </div>
+          <a class="header__right-link" href="#">
+            <svg class="header__right-icon" width="56" height="56" aria-hidden="true">
+              <use xlink:href="images/sprite.svg#icon-markswebb"></use>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="main">
+    <section class="registration">
+      <div class="container">
+        <div class="registration__wrapper">
+          <div class="registration__left">
+            <form class="registration-form" action="#">
+              <h1 class="registration-form__title">Регистрация</h1>
+              <fieldset class="registration-form__group">
+                <div class="registration-form__inner">
+                  <div class="custom-input custom-input--size-xl">
+                    <input class="custom-input__field" type="text" name="surname" id="surname" required>
+                    <label class="custom-input__label" for="surname">Фамилия</label>
+                    <span class="custom-input__error">Поле обязательно для заполнения</span>
+                  </div>
+                  <div class="custom-input">
+                    <input class="custom-input__field" type="text" name="name" id="name" required>
+                    <label class="custom-input__label" for="name">Имя</label>
+                    <span class="custom-input__error">Поле обязательно для заполнения</span>
+                  </div>
+                  <div class="custom-input">
+                    <input class="custom-input__field" type="text" name="second-name" id="second-name" required>
+                    <label class="custom-input__label" for="second-name">Отчество</label>
+                    <span class="custom-input__error">Поле обязательно для заполнения</span>
+                  </div>
+                  <div class="custom-input custom-input--size-xl">
+                    <input class="custom-input__field" type="text" name="login" id="login" required>
+                    <label class="custom-input__label" for="login">Логин</label>
+                    <span class="custom-input__error">Поле обязательно для заполнения</span>
+                  </div>
+                  <div class="custom-input custom-input--size-xl">
+                    <input class="custom-input__field" type="password" name="password" id="password" required>
+                    <label class="custom-input__label" for="password">Пароль</label>
+                    <span class="custom-input__error">Поле обязательно для заполнения</span>
+                  </div>
+                  <div class="custom-input custom-input--size-xl">
+                    <input class="custom-input__field" type="tel" name="phone" id="phone"
+                      placeholder="+7 (ХХХ) ХХХ-ХХ-ХХ" required>
+                    <label class="custom-input__label" for="phone">Телефон</label>
+                    <span class="custom-input__error">Поле обязательно для заполнения</span>
+                  </div>
+                  <div class="custom-input custom-input--size-xl">
+                    <input class="custom-input__field" type="email" name="email" id="email" required>
+                    <label class="custom-input__label" for="email">Email</label>
+                    <span class="custom-input__error">Поле обязательно для заполнения</span>
+                  </div>
+                  <div class="registration-form__bottom">
+                    <label class="registration-form__label-top" for="picture-code">Код с
+                      картинки</label>
+                    <div class="registration-form__bottom-wrapper">
+                      <div class="custom-input">
+                        <input class="custom-input__field" type="password" name="picture-code" id="picture-code"
+                          required>
+                        <span class="custom-input__error">Поле обязательно для заполнения</span>
+                      </div>
+                      <div class="custom-input custom-input--img">
+                        <input class="custom-input__field custom-input__field--img" type="text" name="picture"
+                          id="picture" required>
+                        <img class="custom-input__img" src="images/image-code.png" alt="Картинка с кодом">
+                        <button class="custom-input__button-reset" type="reset">
+                          <svg width="12" height="14" aria-label="Сменить картинку с кодом">
+                            <use xlink:href="images/sprite.svg#icon-reset"></use>
+                          </svg>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </fieldset>
+              <button class="registration-form__button btn" type="button">Продолжить</button>
+              <div class="custom-checkbox">
+                <input class="custom-checkbox__field visually-hidden" type="checkbox" id="agree">
+                <label class="custom-checkbox__label" for="agree">
+                  <span class="custom-checkbox__text">Согласен на обработку и передачу</span>
+                  <a class="custom-checkbox__personal-data" href="#">персональных данных</a>
+                </label>
+                <svg class="custom-checkbox__icon" width="12" height="12" aria-hidden="true">
+                  <use xlink:href="images/sprite.svg#icon-checked"></use>
+                </svg>
+              </div>
+            </form>
+            <a class="registration__enter" href="#">Войти в ГПБ Бизнес-онлайн</a>
+          </div>
+          <div class="registration__description">
+            <h2 class="registration__description-title">ГПБ Бизнес ID — один для всех</h2>
+            <ul class="registration__list">
+              <li class="registration__list-item">
+                <p class="registration__description-text">
+                  Единая учетная запись для работы с&nbsp;продуктами и&nbsp;сервисами, предоставляемыми группой Банк ГПБ
+                  (АО) и&nbsp;партнёрами
+                </p>
+              </li>
+              <li class="registration__list-item">
+                <p class="registration__description-text">
+                  Возможность одновременной работы с&nbsp;несколькими продуктами без необходимости переходить
+                  из&nbsp;одной системы в&nbsp;другую
+                </p>
+              </li>
+              <li class="registration__list-item">
+                <p class="registration__description-text">
+                  Гарантия защиты Ваших персональных данных
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__wrapper">
+        <div class="footer__left">
+          <a class="footer__contact" href="tel:+78001001189">
+            <svg class="footer__contact-icon" width="20" height="20" aria-hidden="true">
+              <use xlink:href="images/sprite.svg#icon-phone"></use>
+            </svg>
+            <span class="footer__contact-text">8 800 100 11 89</span>
+          </a>
+          <a class="footer__contact" href="#">
+            <svg class="footer__contact-icon" width="20" height="20" aria-hidden="true">
+              <use xlink:href="images/sprite.svg#icon-telegramm"></use>
+            </svg>
+            <span class="footer__contact-text">Написать в Telegram</span>
+          </a>
+          <span class="footer__copyright">© 2024 Банк ГПБ (АО) Генеральная лицензия Банка России №354</span>
+          <a class="footer__personal-data" href="#">Политика обработки персональных данных</a>
+        </div>
+        <button class="footer__button-theme" type="button">
+          <span class="footer__button-text">Светлая тема</span>
+          <svg class="footer__theme-icon" width="16" height="16" aria-hidden="true">
+            <use xlink:href="images/sprite.svg#icon-theme"></use>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

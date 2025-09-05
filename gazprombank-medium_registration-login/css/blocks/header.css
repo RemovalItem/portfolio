@@ -1,0 +1,31 @@
+.header__wrapper {
+    padding: 20px 0 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: space-between;
+}
+
+.header__right {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+    justify-self: end;
+}
+
+.header__text-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    align-items: flex-end;
+}
+
+.header__text {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 16px;
+    color: #777B87;
+}
+
+.header__text--grey {
+    color: #A8ACB7;
+}

@@ -1,0 +1,44 @@
+.registration-form {
+    width: 450px;
+    margin: 0 auto 32px;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: #FFFFFF;
+    padding: 32px 32px 39px;
+    justify-self: end;
+}
+
+.registration-form__title {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 28px;
+    color: #1E222E;
+    text-align: center;
+    margin: 0 0 28px;
+}
+
+.registration-form__group {
+    border: none;
+    margin: 0 0 24px;
+    padding: 0;
+}
+
+.registration-form__inner {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 19px 10px;
+}
+
+.registration-form__bottom {
+    grid-column: span 2;
+}
+
+.registration-form__bottom-wrapper {
+    display: flex;
+    gap: 10px;
+}
+
+.registration-form__button {
+    width: 100%;
+    margin: 0 0 24px;
+}

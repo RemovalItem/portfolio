@@ -1,0 +1,26 @@
+.btn {
+    padding: 14px;
+    color: #FFFFFF;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+    background-color: #476BF0;
+    border-radius: 60px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #3356D7;
+}
+
+.btn:focus-visible {
+    background-color: #2143C1;
+    outline: none;
+}
+
+.btn:disabled {
+    background-color: #DBDFEB;
+    cursor: default;
+    color: #777C9B;
+}

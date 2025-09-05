@@ -1,0 +1,57 @@
+.forgot-data-form {
+    padding: 32px;
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    width: 450px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.forgot-data-form__group {
+    border: none;
+    margin: 0 0 28px;
+    padding: 0;
+}
+
+.forgot-data-form__heading {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 28px;
+    color: #1E222E;
+    text-align: center;
+    margin: 0 0 32px;
+}
+
+.forgot-data-form__wrapper {
+    padding: 28px 32px;
+    border: 1px solid #CDCFDE80;
+    border-radius: 12px;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
+
+.forgot-data-form__button {
+    width: 100%;
+}
+
+.forgot-data-form__button-back {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    border: none;
+    background-color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    box-shadow: 2px 2px 20px 0px #101A3B1A;
+    position: absolute;
+    top: 22px;
+    left: -24px;
+    cursor: pointer;
+}
+
+.forgot-data-form__button-back:hover .forgot-data-form__button-back-icon {
+    color: #476BF0;
+}
